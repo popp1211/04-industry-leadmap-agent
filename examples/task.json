@@ -1,0 +1,35 @@
+{
+  "industry": "影视文化与内容科技",
+  "offer": "剧集排播与收入确认业务链路解决方案",
+  "target_accounts": [
+    {
+      "name": "示例文化传媒A",
+      "size": "中型",
+      "signals": [
+        "财报营收下滑",
+        "剧集排播调整"
+      ],
+      "contact": "业务对接人"
+    },
+    {
+      "name": "示例视频平台B",
+      "size": "大型",
+      "signals": [
+        "上线结算流程改造"
+      ],
+      "contact": "平台运营"
+    },
+    {
+      "name": "示例制作公司C",
+      "size": "小型",
+      "signals": [
+        "融资扩张"
+      ],
+      "contact": "制片人"
+    }
+  ],
+  "quarter": "2026Q4",
+  "capacity": {
+    "sales_weekly_hours": 20
+  }
+}
